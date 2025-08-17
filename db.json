@@ -1,0 +1,191 @@
+{
+  "utilisateurs": [
+    {
+      "id": "1",
+      "nom": "Diop",
+      "prenom": "Malick",
+      "telephone": "+221778888888",
+      "email": "admin@campuslog.sn",
+      "password": "admin123",
+      "avatar": "https://pikaso.cdnpk.net/public/production/prompt-templates/211.png?preview=1",
+      "role": "admin",
+      "deleted": false
+    },
+    {
+      "id": "2",
+      "nom": "Ndiaye",
+      "prenom": "Aissatou v2",
+      "telephone": "+221779999997",
+      "email": "agent@campuslog.sn",
+      "password": "agent123",
+      "avatar": "https://pikaso.cdnpk.net/public/production/prompt-templates/211.png?preview=1",
+      "role": "agent",
+      "deleted": false
+    },
+    {
+      "id": "3",
+      "nom": "Ndiaye",
+      "prenom": "Fatou",
+      "telephone": "+221776666666",
+      "email": "fatou020@gmail.com",
+      "password": "agent123",
+      "avatar": "https://pikaso.cdnpk.net/public/production/prompt-templates/211.png?preview=1",
+      "role": "etudiant",
+      "deleted": false
+    },
+    {
+      "id": "4",
+      "nom": "lo",
+      "prenom": "Ousmane",
+      "email": "benzo020@gmail.com",
+      "password": "liverppol",
+      "avatar": "https://res.cloudinary.com/dvzo0zlpg/image/upload/v1755296675/ojkk1kcrecdpffeukrsk.jpg",
+      "telephone": "+221779009874",
+      "role": "agent",
+      "deleted": false
+    },
+    {
+      "id": "5",
+      "nom": "Sow",
+      "prenom": "Morales",
+      "email": "rp@ecole221.com",
+      "password": "Liverpool040",
+      "avatar": "https://res.cloudinary.com/dvzo0zlpg/image/upload/v1755352575/rymz6qwp5ctc5gesnwn9.jpg",
+      "telephone": "+221779009876",
+      "role": "agent",
+      "deleted": false
+    }
+  ],
+  "chambres": [
+    {
+      "id": "1",
+      "code": "CH-101-A",
+      "numero": "101",
+      "capacite": 30,
+      "statut": "libre",
+      "id_etage": "2",
+      "deleted": false
+    },
+    {
+      "id": "2",
+      "code": "CH-101-B",
+      "numero": "40",
+      "capacite": 50,
+      "statut": "libre",
+      "id_etage": "1",
+      "deleted": false
+    },
+    {
+      "id": "3",
+      "code": "BB2*EA1*CH4",
+      "numero": "4",
+      "capacite": 28,
+      "statut": "libre",
+      "id_etage": "1",
+      "deleted": false
+    }
+  ],
+  "admin": [
+    {
+      "id": "1",
+      "id_utilisateur": "1"
+    }
+  ],
+  "etudiants": [
+    {
+      "id": "1",
+      "id_utilisateur": "3",
+      "sexe": "F",
+      "matricule": "ETD2025001",
+      "filiere": "Informatique",
+      "niveau": "L2"
+    }
+  ],
+  "agents": [
+    {
+      "id": "1",
+      "id_utilisateur": "2"
+    },
+    {
+      "id": "2",
+      "id_utilisateur": "4"
+    },
+    {
+      "id": "3",
+      "id_utilisateur": "5"
+    }
+  ],
+  "blocs": [
+    {
+      "id": "1",
+      "code_bloc": "B1",
+      "nom_bloc": "Bloc A",
+      "description": "Bloc réservé aux étudiants de première années",
+      "deleted": false
+    },
+    {
+      "id": "2",
+      "code_bloc": "B2",
+      "nom_bloc": "Bloc B",
+      "description": "cette bloc est reserver aux etudiants de deuxieme annee",
+      "deleted": false
+    }
+  ],
+  "etages": [
+    {
+      "id": "1",
+      "code_etage": "A1",
+      "nom_etage": "1er étage",
+      "id_bloc": "2",
+      "description": "Étage principal du Bloc A",
+      "deleted": false
+    },
+    {
+      "id": "2",
+      "code_etage": "A2",
+      "nom_etage": "2e etage",
+      "id_bloc": "1",
+      "description": "cette etage est tres belle et confortables",
+      "deleted": false
+    }
+  ],
+  "affectations": [
+    {
+      "id": "1",
+      "etudiant_id": "1",
+      "chambre_id": "1",
+      "date_debut": "2025/05/12",
+      "date_fin": "2025/07/18",
+      "effectuée_par": "2",
+      "type_affectation": "automatique"
+    }
+  ],
+  "modeles-codification": [
+    {
+      "id": "1",
+      "nom_modele": "Modèle Résidence Standard",
+      "description": "vfgfsgfsgfggbfgbgfsfgfsggfgfsgfg",
+      "structure_parts": [
+        "Bloc",
+        "Etage",
+        "Chambre"
+      ],
+      "separator": "*",
+      "prefix_bloc": "B",
+      "prefix_etage": "E",
+      "prefix_chambre": "CH",
+      "actif": true,
+      "deleted": false
+    }
+  ],
+  "historiques": [
+    {
+      "id": "1",
+      "action": "Affectation chambre CH-101-A à Fatou Diop",
+      "utilisateur_id": 2,
+      "etudiant_id": 1,
+      "chambre_id": 1,
+      "date": "2025-08-01T10:30:00"
+    }
+  ]
+}
